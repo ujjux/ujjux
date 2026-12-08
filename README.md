@@ -19,7 +19,7 @@
 🔹 B.Tech CSE'26 @ **JIET, Jodhpur** | CGPA: **8.63/10**  
 🔹 Passionate about **system design, backend architecture, and solving real-world problems through code**.
 
-**Portfolio:** [ujjux.netlify.app](https://ujjux.netlify.app)  
+**Portfolio:** [ujjux.me](https://ujjux.me)  
 **Reach me:** [ujjwalkumar0514@gmail.com](mailto:ujjwalkumar0514@gmail.com)
 
 ---
@@ -96,7 +96,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ujjux-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/ujjux/)  
 [![GitHub](https://img.shields.io/badge/GitHub-ujjux-black?style=flat&logo=github)](https://github.com/ujjux)  
 [![LeetCode](https://img.shields.io/badge/LeetCode-ujjux-orange?style=flat&logo=leetcode)](https://leetcode.com/ujjux/)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-ujjux.netlify.app-00C7B7?style=flat&logo=netlify)](https://ujjux.me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ujjux.me-00C7B7?style=flat&logo=netlify)](https://ujjux.me)
 
 ---
 
