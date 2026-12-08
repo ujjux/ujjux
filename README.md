@@ -2,12 +2,12 @@
 
 ---
 # GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ujjwalkumarsahni&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ujjwalkumarsahni&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalkumarsahni&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.vercel.app/api?username=ujjux&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=ujjux&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ujjux&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ujjwalkumarsahni&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=ujjux&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
@@ -19,7 +19,7 @@
 🔹 B.Tech CSE'26 @ **JIET, Jodhpur** | CGPA: **8.63/10**  
 🔹 Passionate about **system design, backend architecture, and solving real-world problems through code**.
 
-**Portfolio:** [ujjwalkumarsahni.netlify.app](https://ujjwalkumarsahni.netlify.app)  
+**Portfolio:** [ujjux.netlify.app](https://ujjux.netlify.app)  
 **Reach me:** [ujjwalkumar0514@gmail.com](mailto:ujjwalkumar0514@gmail.com)
 
 ---
@@ -43,7 +43,7 @@
 ---
 
 ### ReImage – AI-Powered Image Processing Platform  
-🔗 [Live Demo](https://reimage.onrender.com/) | [GitHub Repo](https://github.com/ujjwalkumarsahni/ReImage)  
+🔗 [Live Demo](https://reimage.onrender.com/) | [GitHub Repo](https://github.com/ujjux/ReImage)  
 > Scalable **AI-based image processing platform** using **Clipdrop API** for background removal, enhancement, and text-to-image generation.  
 > Implemented **secure authentication**, **role-based authorization**, and **Razorpay payment integration**.  
 > Optimized RESTful APIs for image pipelines and deployed on **Render** with high availability.
@@ -51,13 +51,13 @@
 ---
 
 ### Online Doctor Consultation & Video Call Platform  
-🔗 [Live Demo](https://online-doctor-consult-frontend.onrender.com/) | [GitHub Repo](https://github.com/ujjwalkumarsahni/Online-Doctor-Consult)  
+🔗 [Live Demo](https://online-doctor-consult-frontend.onrender.com/) | [GitHub Repo](https://github.com/ujjux/Online-Doctor-Consult)  
 > Full-stack telemedicine platform with **JWT authentication, Razorpay payments, WebRTC-based video consultations**, and **role-based dashboards for doctors and patients**.
 
 ---
 
 ### Learning Management System (LMS)   
-🔗 [Live Demo](https://lms-frontend-rosy-seven.vercel.app/) | [GitHub Repo](https://github.com/ujjwalkumarsahni/Learning-Management-System)  
+🔗 [Live Demo](https://lms-frontend-rosy-seven.vercel.app/) | [GitHub Repo](https://github.com/ujjux/Learning-Management-System)  
 > Building an end-to-end LMS with **Admin, Instructor, and Student panels**, course creation, enrollment, progress tracking, and performance analytics.
 
 ---
@@ -93,10 +93,10 @@
 
 # 🔗 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ujjwalkumarsahni-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/ujjwalkumarsahni/)  
-[![GitHub](https://img.shields.io/badge/GitHub-ujjwalkumarsahni-black?style=flat&logo=github)](https://github.com/ujjwalkumarsahni)  
-[![LeetCode](https://img.shields.io/badge/LeetCode-ujjwalkumarsahni-orange?style=flat&logo=leetcode)](https://leetcode.com/ujjwalkumarsahni/)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-ujjwalkumarsahni.netlify.app-00C7B7?style=flat&logo=netlify)](https://ujjwalkumarsahni.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ujjux-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/ujjux/)  
+[![GitHub](https://img.shields.io/badge/GitHub-ujjux-black?style=flat&logo=github)](https://github.com/ujjux)  
+[![LeetCode](https://img.shields.io/badge/LeetCode-ujjux-orange?style=flat&logo=leetcode)](https://leetcode.com/ujjux/)  
+[![Portfolio](https://img.shields.io/badge/Portfolio-ujjux.netlify.app-00C7B7?style=flat&logo=netlify)](https://ujjux.me)
 
 ---
 
